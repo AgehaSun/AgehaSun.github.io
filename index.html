@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="cn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ageha Sun's Portfolio">
+    <link rel="icon" href="/icons/favicon.webp" type="image/png">
+    <title>Ageha</title>
+    <link href="data:text/css;base64,DQouY29udGFpbmVyIHsNCiAgICBwb3NpdGlvbjogcmVsYXRpdmU7DQogICAgd2lkdGg6IDEwMHZ3Ow0KICAgIGhlaWdodDogMTAwdmg7DQogICAgb3ZlcmZsb3c6IGhpZGRlbjsNCiAgICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1jb2xvci1iZy1kZWZhdWx0KTsNCn0NCg0KDQpoZWFkZXJ7DQogICAgZGlzcGxheTogbm9uZTsNCn0NCg0KI25hdl9hcmVhew0KICAgIGRpc3BsYXk6IG5vbmU7DQp9DQoNCiNtYWluX2NvbnRhaW5lcnsNCiAgICBkaXNwbGF5OiBub25lOw0KfQ0KDQoNCg0KDQovKiBTRUMgMSAtLSB1bnN1cHBvcnRlZCBkZXZpY2UgKi8NCg0KI3Vuc3VwcG9ydGVkX2RldmljZXsNCiAgICBwb3NpdGlvbjogYWJzb2x1dGU7DQogICAgdG9wOiAwOw0KICAgIGxlZnQ6IDA7DQogICAgd2lkdGg6IDEwMCU7DQogICAgaGVpZ2h0OiAxMDAlOw0KICAgIGRpc3BsYXk6IGZsZXg7DQogICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7DQogICAgYWxpZ24taXRlbXM6IGNlbnRlcjsNCiAgICBwYWRkaW5nOiAyMCUgMTIlOw0KfQ0KDQojdW5zdXBwb3J0ZWRfZGV2aWNlX3RpcHN7DQogICAgcG9zaXRpb246IHJlbGF0aXZlOw0KDQogICAgYmFja2dyb3VuZC1jb2xvcjogaHNsYSgyMzIsIDU1JSwgNjAlLCAwLjEpOw0KICAgIGJvcmRlcjogMXB4IGRhc2hlZCBoc2xhKDIxMywgMTAwJSwgODYlLCAwLjcpOw0KDQogICAgZGlzcGxheTogZmxleDsNCiAgICBmbGV4LWRpcmVjdGlvbjogY29sdW1uOw0KICAgIGdhcDo0dmg7DQogICAgcGFkZGluZzogMTIlIDglIDIwJSA4JTsNCiAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsNCn0NCg0KLmNvbnRyb2xfcG9pbnQgew0KICAgIHBvc2l0aW9uOiBhYnNvbHV0ZTsNCiAgICB6LWluZGV4OiAxOw0KICAgIHdpZHRoOiA4cHg7DQogICAgaGVpZ2h0OiA4cHg7DQogICAgYmFja2dyb3VuZDogaHNsKDI0OCwgNzYlLCA1NiUpOw0KICAgIGJvcmRlcjogMXB4IHNvbGlkIGhzbCgwLCAwJSwgMTAwJSk7DQp9DQoNCi5jb250cm9sX3BvaW50X3RvcC1sZWZ0IHsNCiAgICB0b3A6IDA7DQogICAgbGVmdDogMDsNCiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTsNCn0NCg0KLmNvbnRyb2xfcG9pbnRfdG9wLXJpZ2h0IHsNCiAgICB0b3A6IDA7DQogICAgcmlnaHQ6IDA7DQogICAgdHJhbnNmb3JtOiB0cmFuc2xhdGUoNTAlLCAtNTAlKTsNCn0NCg0KLmNvbnRyb2xfcG9pbnRfYm90dG9tLWxlZnQgew0KICAgIGJvdHRvbTogMDsNCiAgICBsZWZ0OiAwOw0KICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIDUwJSk7DQp9DQoNCi5jb250cm9sX3BvaW50X2JvdHRvbS1yaWdodCB7DQogICAgYm90dG9tOiAwOw0KICAgIHJpZ2h0OiAwOw0KICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlKDUwJSwgNTAlKTsNCn0NCg0KDQoNCi8qIFNFQyAyIC0tIGNuICovDQoNCiN1bnN1cHBvcnRlZF9kZXZpY2VfY257DQogICAgZGlzcGxheTogZmxleDsNCiAgICBmbGV4LWRpcmVjdGlvbjogY29sdW1uOw0KICAgIGp1c3RpZnktY29udGVudDogY2VudGVyOw0KICAgIGFsaWduLWl0ZW1zOiBjZW50ZXI7DQp9DQoNCiN1bnN1cHBvcnRlZF9kZXZpY2VfMV9jbnsNCiAgICBmb250LXNpemU6IDI0cHg7DQogICAgZm9udC13ZWlnaHQ6IGJvbGQ7DQogICAgY29sb3I6ICNhM2Q0ZjM7DQogICAgcGFkZGluZzogNCUgMDsNCn0NCg0KI3Vuc3VwcG9ydGVkX2RldmljZV8yX2NuLCN1bnN1cHBvcnRlZF9kZXZpY2VfM19jbnsNCiAgICBmb250LXNpemU6IDE0cHg7DQogICAgZm9udC13ZWlnaHQ6IG5vcm1hbDsNCiAgICBjb2xvcjogcmdiYSgxNjMsIDIxMiwgMjQzLCAwLjYyKTsNCn0NCg0KDQovKiBTRUMgMiAtLSBlbiAqLw0KI3Vuc3VwcG9ydGVkX2RldmljZV9lbnsNCiAgICBkaXNwbGF5OiBmbGV4Ow0KICAgIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47DQogICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7DQogICAgYWxpZ24taXRlbXM6IGNlbnRlcjsNCn0NCg0KI3Vuc3VwcG9ydGVkX2RldmljZV8xX2Vuew0KICAgIGZvbnQtc2l6ZTogMjBweDsNCiAgICBmb250LXdlaWdodDogYm9sZDsNCiAgICBjb2xvcjogI2I0OTdmZjsNCiAgICBwYWRkaW5nOiA0JSAwOw0KfQ0KDQojdW5zdXBwb3J0ZWRfZGV2aWNlXzJfZW4sI3Vuc3VwcG9ydGVkX2RldmljZV8zX2Vuew0KICAgIGZvbnQtc2l6ZTogMTJweDsNCiAgICBmb250LXdlaWdodDogbm9ybWFsOw0KICAgIGNvbG9yOiByZ2JhKDE3OCwgMTYzLCAyNDMsIDAuNjIpOw0KfQ0KDQoNCg0KLyogU0VDIDEgLS0gYmFja2dyb3VuZCAqLw0KDQojYmFja2dyb3VuZF9ub2lzZSB7DQogICAgcG9zaXRpb246IGFic29sdXRlOw0KICAgIHotaW5kZXg6LTE7DQogICAgd2lkdGg6IDEwMCU7DQogICAgaGVpZ2h0OiAxMDAlOw0KICAgIHRvcDogMDsNCiAgICBsZWZ0OiAwOw0KICAgIHJpZ2h0OiAwOw0KICAgIGJvdHRvbTogMDsNCg0KICAgIGJhY2tncm91bmQtaW1hZ2U6IHVybCgiL3RleHR1cmVzL25vaXNlLndlYnAiKTsNCiAgICBiYWNrZ3JvdW5kLXJlcGVhdDogcmVwZWF0Ow0KICAgIGJhY2tncm91bmQtc2l6ZTogMzAlOw0KICAgIG1peC1ibGVuZC1tb2RlOiBzY3JlZW47DQogICAgb3BhY2l0eTogMC4xOw0KfQ0KDQojYmFja2dyb3VuZF9yb3VuZF8xIHsNCiAgICB6LWluZGV4OiAxOw0KICAgIHBvc2l0aW9uOiBhYnNvbHV0ZTsNCiAgICB3aWR0aDogMTAwdnc7DQogICAgaGVpZ2h0OiA2MHZ3Ow0KICAgIGxlZnQ6IC0wJTsNCiAgICBib3R0b206IC0xMCU7DQogICAgb3BhY2l0eTogMTsNCiAgICBib3JkZXItcmFkaXVzOiA5OTlweDsNCiAgICBmaWx0ZXI6IGJsdXIoMTAwcHgpOw0KDQp9DQoNCiNiYWNrZ3JvdW5kX3JvdW5kXzIgew0KICAgIHotaW5kZXg6IDI7DQogICAgcG9zaXRpb246IGFic29sdXRlOw0KICAgIHJpZ2h0OiAtNDAlOw0KICAgIGJvdHRvbTogLTMwJTsNCiAgICB3aWR0aDogODB2dzsNCiAgICBoZWlnaHQ6IDYwdmg7DQogICAgb3BhY2l0eTogMTsNCiAgICBib3JkZXItcmFkaXVzOiA5OTlweDsNCiAgICBmaWx0ZXI6IGJsdXIoMTAwcHgpOw0KDQp9" media="(max-width: 1023px)"  rel="stylesheet">
+    <link href="/assets/frame_desktop-Jta_t4vM.css" media="(min-width: 1024px)" rel="stylesheet">
+    <link href="/assets/main_section-C_l1t6rB.css" media="(min-width: 1024px)" rel="stylesheet">
+    <link href="/assets/image_browser-DE4AKIxy.css" media="(min-width: 1024px)" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-Bn_FrnIt.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BUdzl9Fy.css">
+</head>
+
+
+<body>
+
+
+
+    <div class="container">
+        <header>
+            <div id="header_container">
+                <div class="header_title">
+                    <h1 class="header_title_text text_en text_b2">AGEHA SUN</h1>
+                </div>
+                <div class="header_option">
+                    <span class="header_option_text text_en text_b2">M</span>
+                    <span class="header_option_text text_en text_b2">E</span>
+                    <div class="header_option_icon" id="header_option_menu_button">
+                        <div class="header_option_icon_line" id="header_option_icon_line_top"></div>
+                        <div class="header_option_icon_line" id="header_option_icon_line_bottom"></div>
+                        <div class="header_option_background"></div>
+                    </div>
+                    <span class="header_option_text text_en text_b2">N</span>
+                    <span class="header_option_text text_en text_b2">U</span>
+                </div>
+                <div class="header_icon_container">
+                    <img alt="" class="header_icon" src="/icons/ageha.webp">
+                </div>
+            </div>
+        </header>
+        <nav id="nav_area">
+            <div id="nav_card">
+                <div class="top_edge">
+                    <div class="top_edge_1">
+                        <div class="top_edge_number">00</div>
+                        <div class="top_edge_name">navigation - panel</div>
+                        <div class="top_edge_dot">■</div>
+                    </div>
+                    <div class="top_edge_2"></div>
+                </div>
+                <div id="nav_title">
+                    <div id="nav_title_text" class="title_en text_d4">MENU</div>
+                </div>
+                <ul id="nav_option_list">
+                    <li>
+                        <a class="nav_option" id="nav_option_home">
+                            <div class="nav_option_text_area">
+                                <div class="nav_option_text text_cn text_b2">首页</div>
+                                <div class="nav_option_text_background"></div>
+                            </div>
+                            <div class="nav_option_text_english text_en text_b2">_home</div>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav_option" id="nav_option_DV">
+                            <div class="nav_option_text_area">
+                                <div class="nav_option_text text_cn text_b2">数据可视化项目</div>
+                                <div class="nav_option_text_background"></div>
+                            </div>
+                            <div class="nav_option_text_english text_en text_b2">_data_visualization</div>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav_option" id="nav_option_OOD">
+                            <div class="nav_option_text_area">
+                                <div class="nav_option_text text_cn text_b2">办公&业务系统 - 桌面端</div>
+                                <div class="nav_option_text_background"></div>
+                            </div>
+                            <div class="nav_option_text_english text_en text_b2">_OA_and_business_system_desktop</div>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav_option" id="nav_option_OOM">
+                            <div class="nav_option_text_area">
+                                <div class="nav_option_text text_cn text_b2">办公&业务系统 - 移动端</div>
+                                <div class="nav_option_text_background"></div>
+                            </div>
+                            <div class="nav_option_text_english text_en text_b2">_OA_and_business_system_mobile</div>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav_option" id="nav_option_AM">
+                            <div class="nav_option_text_area">
+                                <div class="nav_option_text text_cn text_b2">关于我</div>
+                                <div class="nav_option_text_background"></div>
+                            </div>
+                            <div class="nav_option_text_english text_en text_b2">_about_me</div>
+                        </a>
+                    </li>
+                </ul>
+                <div id="nav_bottom_edge">
+                    <div class='nav_bottom_icon'></div>
+                    <div id='nav_bottom_2'></div>
+                    <div class='nav_bottom_icon'></div>
+                </div>
+            </div>
+        </nav>
+        <main id="main_container">
+            <div id="main_section_container">
+                <div class="main_section" id="main_section_home">
+                    <footer>
+                        <p class="footer_name text_en text_b1">HOME</p>
+                        <p class="footer_part text_en text_b1">PART - 01</p>
+                    </footer>
+                    <div id="home_hello_area">
+                        <div id="home_hello">
+                            <div class="control_point control_point_3 control_point_top-left"></div>
+                            <div class="control_point control_point_3 control_point_top-right"></div>
+                            <div class="control_point control_point_3 control_point_bottom-left"></div>
+                            <div class="control_point control_point_3 control_point_bottom-right"></div>
+                            <div id="home_hello_border" class="dashed_line dashed_line_3"></div>
+                            <div id="home_hello_en" class="text_en text_t2">Hello</div>
+                            <div id="home_hello_cn" class="title_cn text_d2">你好</div>
+                            <div id="home_hello_filter"></div>
+                            <div id="home_hello_bg"></div>
+                        </div>
+                    </div>
+                    <div id="home_paper_a">
+                        <div class="top_edge">
+                            <div class="top_edge_1">
+                                <div class="top_edge_number">01</div>
+                                <div class="top_edge_name">home - 20250815</div>
+                                <div class="top_edge_dot">■</div>
+                            </div>
+                            <div class="top_edge_2"></div>
+                        </div>
+                        <div id="home_paper_a_title">
+                            <div id="paper_a_title_name_en" class="title_en text_d4">AGEHA <span id="paper_a_title_name_en_s" class="title_en text_d4">S</span>UN</div>
+                            <div id="paper_a_title_name_cn" class="text_cn text_t2">孙志远 作品集</div>
+                            <div class="paper_a_title_skill text_en text_b2" id="paper_a_title_skill_1">UI DESIGN, GRAPHIC DESIGN, ILLUSTRATION</div>
+                            <div class="paper_a_title_skill text_en text_b2" id="paper_a_title_skill_2">3D MODELING,3D ANIMATION, 3D CHARACTER</div>
+                            <div class="paper_a_title_skill text_en text_b2" id="paper_a_title_skill_3">WEB TECH,JAVASCRIPT, THREE.JS, BABYLON.JS</div>
+                            <div class="paper_a_title_skill text_en text_b2" id="paper_a_title_skill_4">INTERACTION DESIGN,UNITY, C#</div>
+                        </div>
+                        <div id="home_paper_a_content">
+                            <div id="scene_slide_bar">
+                                <div id="scene_slide_bar_c"></div>
+                            </div>
+                            <canvas id="scene_3d"></canvas>
+                            <div id="paper_wireframe_a" class="paper_wireframe dashed_line dashed_line_1">
+                                <div class="control_point control_point_1 control_point_top-left"></div>
+                                <div class="control_point control_point_1 control_point_top-right"></div>
+                                <div class="control_point control_point_1 control_point_bottom-left"></div>
+                                <div class="control_point control_point_1 control_point_bottom-right"></div>
+                                <div class="paper_wireframe_diagonals">
+                                    <svg class="paper_wireframe_diagonal-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+                                        <line x1="0" y1="0" x2="100" y2="100" stroke-width="0.2"/>
+                                        <line x1="100" y1="0" x2="0" y2="100" stroke-width="0.2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div id="paper_wireframe_b" class="paper_wireframe dashed_line dashed_line_1">
+                                <div class="control_point control_point_1 control_point_top-left"></div>
+                                <div class="control_point control_point_1 control_point_top-right"></div>
+                                <div class="control_point control_point_1 control_point_bottom-left"></div>
+                                <div class="control_point control_point_1 control_point_bottom-right"></div>
+                                <div class="paper_wireframe_diagonals">
+                                    <svg class="paper_wireframe_diagonal-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+                                        <line x1="0" y1="0" x2="100" y2="100" stroke-width="0.2"/>
+                                        <line x1="100" y1="0" x2="0" y2="100" stroke-width="0.2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div id="paper_wireframe_c" class="paper_wireframe dashed_line dashed_line_1">
+                                <div class="control_point control_point_1 control_point_top-left"></div>
+                                <div class="control_point control_point_1 control_point_top-right"></div>
+                                <div class="control_point control_point_1 control_point_bottom-left"></div>
+                                <div class="control_point control_point_1 control_point_bottom-right"></div>
+                                <div class="paper_wireframe_diagonals">
+                                    <svg class="paper_wireframe_diagonal-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+                                        <line x1="0" y1="0" x2="100" y2="100" stroke-width="0.2"/>
+                                        <line x1="100" y1="0" x2="0" y2="100" stroke-width="0.2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="home_paper_b">
+                        <div class="top_edge">
+                            <div class="top_edge_1">
+                                <div class="top_edge_number">02</div>
+                                <div class="top_edge_name">home - 20250815</div>
+                                <div class="top_edge_dot">■</div>
+                            </div>
+                            <div class="top_edge_2"></div>
+                        </div>
+                        <div id="home_paper_b_content">
+                            <div id="paper_b_wireframe_a" class="paper_wireframe dashed_line dashed_line_2">
+                                <div class="control_point control_point_2 control_point_top-left"></div>
+                                <div class="control_point control_point_2 control_point_top-right"></div>
+                                <div class="control_point control_point_2 control_point_bottom-left"></div>
+                                <div class="control_point control_point_2 control_point_bottom-right"></div>
+                            </div>
+                            <div id="paper_b_wireframe_b" class="paper_wireframe dashed_line dashed_line_2">
+                                <div class="control_point control_point_2 control_point_top-left"></div>
+                                <div class="control_point control_point_2 control_point_top-right"></div>
+                                <div class="control_point control_point_2 control_point_bottom-left"></div>
+                                <div class="control_point control_point_2 control_point_bottom-right"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="home_bg">
+                        <div id="home_grid_l1">
+                        </div>
+                        <div id="home_grid_l2">
+                            <div class="home_grid_pattern"></div>
+                        </div>
+                        <div id="home_grid_l3">
+                            <div id="home_grid_l3_text">USER<br>INTERFACE </div>
+                        </div>
+                        <div id="home_grid_r1">
+                            <div class="home_grid_pattern"></div>
+                            <div id="home_grid_r1_text">PORTFOLIO </div>
+                        </div>
+                        <div id="home_grid_r2">
+                        </div>
+                        <div id="home_grid_r3">
+                            <div id="home_grid_r3_text">AGEHA DRIFTAGE</div>
+                            <div class="home_grid_pattern"></div>
+                        </div>
+                    </div>
+                    <div id="home_decoration_right">
+                        <div class="home_decoration_right_icon"></div>
+                        <div class="home_decoration_right_icon"></div>
+                        <div class="home_decoration_right_icon"></div>
+                        <div class="home_decoration_right_icon"></div>
+                        <div class="home_decoration_right_icon"></div>
+                        <div class="home_decoration_right_icon"></div>
+                        <div class="home_decoration_right_icon"></div>
+                        <div class="home_decoration_right_icon"></div>
+                        <div class="home_decoration_right_icon"></div>
+                        <div class="home_decoration_right_icon"></div>
+                    </div>
+                    <div id="home_decoration_pen"></div>
+                </div>
+                <div class="main_section" id="main_section_DV">
+                    <footer>
+                        <p class="footer_name text_en text_b1">DATA VISUALIZATION</p>
+                        <p class="footer_part text_en text_b1">PART - 02</p>
+                    </footer>
+                    <div id="DV_title">
+                        <p class="DV_title_text title_cn text_d1">数据可视化</p>
+                        <div class="DV_decoration_line">
+                            <div class="decoration_line_container">
+                                <div class="decoration_line_left"></div>
+                            </div>
+                            <div class="decoration_icon_container">
+                                <div class="decoration_icon"></div>
+                                <div class="decoration_icon"></div>
+                                <div class="decoration_icon"></div>
+                            </div>
+                            <div class="decoration_line_container">
+                                <div class="decoration_line_right"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="DV_description">
+                        <p class="DV_description_text text_cn text_b3">
+                            结合Three.js与GSAP设计实现交互式数据可视化，从设计构思到3D动效交互的完整流程，服务于政府机构与科研院所的数据展示需求，注重视觉表现与用户交互体验的统一。</p>
+                        <div id="DV_tag_list">
+                            <div class="tag_container"><span class="tag_text">3D可交互地图</span></div>
+                            <div class="tag_container"><span class="tag_text">2.5D地图</span></div>
+                            <div class="tag_container"><span class="tag_text">模块化组件</span></div>
+                            <div class="tag_container"><span class="tag_text">3D效果组件</span></div>
+                            <div class="tag_container"><span class="tag_text">数据可视化动画</span></div>
+                            <div class="tag_container"><span class="tag_text">定制模块</span></div>
+                            <div class="tag_container"><span class="tag_text">多种主题</span></div>
+                            <div class="tag_container"><span class="tag_text">浙江省农业科学院</span></div>
+                            <div class="tag_container"><span class="tag_text">浙江省委统战部</span></div>
+                            <div class="tag_container"><span class="tag_text">杭州市委统战部</span></div>
+                            <div class="tag_container"><span class="tag_text">枣庄市委统战部</span></div>
+
+                        </div>
+                    </div>
+                    <ul id="DV_button_list">
+                        <li class="DV_button" id="DV_button_1">
+                            <div class="DV_button_name" id="DV_button_01_name">
+                                <p class="DV_button_text title_cn text_t2">可视化大屏模板</p>
+                                <p class="DV_button_english_text text_en text_b3">Data Visualization Template</p>
+                            </div>
+                            <div class="DV_button_mask">
+                                <img src="/images/frame/DV/icon_templete.webp" alt="" id="DV_button_icon_1_img">
+                            </div>
+                            <div id="DV_button_bg_1">
+                                <div id="DV_button_color_source_1"></div>
+                                <img src="/images/frame/DV/halftone.webp" alt="" class="DV_button_bg_img">
+                            </div>
+                        </li>
+                        <li class="DV_button" id="DV_button_2">
+                            <div class="DV_button_name" id="DV_button_02_name">
+                                <p class="DV_button_english_text text_en text_b3">Data Visualization Page Editor</p>
+                                <p class="DV_button_text title_cn text_t2">数据可视化编辑器</p>
+                            </div>
+                            <div class="DV_button_mask">
+                                <img src="/images/frame/DV/icon_component.webp" alt="" id="DV_button_icon_2_img">
+                            </div>
+                            <div id="DV_button_bg_2">
+                                <div id="DV_button_color_source_2"></div>
+                                <img src="/images/frame/DV/halftone.webp" alt="" class="DV_button_bg_img">
+                            </div>
+                        </li>
+                    </ul>
+                    <div id="DV_section_1" class="dashed_line dashed_line_4">
+                        <div id="DV_section_1_image_container">
+                            <img class="DV_section_1_image" src="/images/frame/DV/DV_01.webp" alt="">
+                            <img class="DV_section_1_image" src="/images/frame/DV/DV_02.webp" alt="">
+                            <img class="DV_section_1_image" src="/images/frame/DV/DV_03.webp" alt="">
+                            <img class="DV_section_1_image" src="/images/frame/DV/DV_04.webp" alt="">
+                            <img class="DV_section_1_image" src="/images/frame/DV/DV_05.webp" alt="">
+                            <img class="DV_section_1_image" src="/images/frame/DV/DV_06.webp" alt="">
+                        </div>
+                        <div class="control_point control_point_4 control_point_top-left"></div>
+                        <div class="control_point control_point_4 control_point_top-right"></div>
+                        <div class="control_point control_point_4 control_point_bottom-left"></div>
+                        <div class="control_point control_point_4 control_point_bottom-right"></div>
+                    </div>
+                    <div id="DV_section_2" class="dashed_line dashed_line_4">
+                        <div id="DV_map"></div>
+                        <div class="control_point control_point_4 control_point_top-left"></div>
+                        <div class="control_point control_point_4 control_point_top-right"></div>
+                        <div class="control_point control_point_4 control_point_bottom-left"></div>
+                        <div class="control_point control_point_4 control_point_bottom-right"></div>
+                    </div>
+                    <div id="DV_wave">
+                        <div id="DV_wave_container"></div>
+                        <div id="DV_wave_title">
+                            <p id="DV_wave_title_text" class="title_en text_d4">DATA VISUALIZATION</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="main_section" id="main_section_OBD">
+                    <footer>
+                        <p class="footer_name text_en text_b1">OA AND BUSINESS SYSTEM - DESKTOP</p>
+                        <p class="footer_part text_en text_b1">PART - 03</p>
+                    </footer>
+                    <div id="OBD_title">
+                        <p class="OBD_title_text title_cn text_d1">办公与业务系统 - 桌面端</p>
+                        <img alt="" id="OBD_title_bg" src="/images/frame/OBD/nav_page_OBD_title_bg.webp">
+                    </div>
+                    <div id="OBD_description">
+                        <p class="DV_description_text text_cn text_b3">
+                            负责政府与高校、科研院所的办公与业务系统的界面设计，涵盖OA办公系统、数据服务平台与各类业务管理平台。</p>
+                        <div id="OOD_tag_list">
+                            <div class="tag_container"><span class="tag_text">办公OA</span></div>
+                            <div class="tag_container"><span class="tag_text">数据中台</span></div>
+                            <div class="tag_container"><span class="tag_text">可配置门户</span></div>
+                            <div class="tag_container"><span class="tag_text">设计规范</span></div>
+                            <div class="tag_container"><span class="tag_text">科研管理</span></div>
+                            <div class="tag_container"><span class="tag_text">财务管理</span></div>
+                            <div class="tag_container"><span class="tag_text">人事管理</span></div>
+                            <div class="tag_container"><span class="tag_text">会议管理</span></div>
+                            <div class="tag_container"><span class="tag_text">通用框架</span></div>
+                            <div class="tag_container"><span class="tag_text">浙江省委组织部</span></div>
+                            <div class="tag_container"><span class="tag_text">浙江省委统战部</span></div>
+                            <div class="tag_container"><span class="tag_text">浙江省农业科学院</span></div>
+                            <div class="tag_container"><span class="tag_text">湖南省委统战部</span></div>
+                        </div>
+                    </div>
+                    <ul id="OBD_button_list">
+                        <li class="OBD_button" id="OBD_button_1">
+                            <p class="OBD_button_number_text title_en text_d2">01</p>
+                            <p class="OBD_button_text text_cn text_t1">案例 - 可配置门户</p>
+                            <div class="OBD_button_icon">
+                                <img alt="" class="OBD_button_icon_img" src="/icons/link.webp">
+                            </div>
+                            <div class="OBD_button_bg"></div>
+                        </li>
+                        <li class="OBD_button" id="OBD_button_2">
+                            <p class="OBD_button_number_text title_en text_d2">02</p>
+                            <p class="OBD_button_text text_cn text_t1">案例 - 综合数据服务平台</p>
+                            <div class="OBD_button_icon">
+                                <img alt="" class="OBD_button_icon_img" src="/icons/link.webp">
+                            </div>
+                            <div class="OBD_button_bg"></div>
+                        </li>
+                        <li class="OBD_button" id="OBD_button_3">
+                            <p class="OBD_button_number_text title_en text_d2">03</p>
+                            <p class="OBD_button_text text_cn text_t1">案例 - 省农科院数字化改造</p>
+                            <div class="OBD_button_icon">
+                                <img alt="" class="OBD_button_icon_img" src="/icons/link.webp">
+                            </div>
+                            <div class="OBD_button_bg"></div>
+                        </li>
+                    </ul>
+                    <div class="OBD_section" id="OBD_section_1">
+                        <div class="OBD_section_image_container">
+                            <img alt="" class="OBD_section_image" src="/images/frame/OBD/OOD_1.webp">
+                        </div>
+                        <div class="control_point control_point_5 control_point_top-left"></div>
+                        <div class="control_point control_point_5 control_point_top-right"></div>
+                        <div class="control_point control_point_5 control_point_bottom-left"></div>
+                        <div class="control_point control_point_5 control_point_bottom-right"></div>
+                    </div>
+                    <div class="OBD_section" id="OBD_section_2">
+                        <div class="OBD_section_image_container">
+                            <img alt="" class="OBD_section_image" src="/images/frame/OBD/OOD_2.webp">
+                        </div>
+                        <div class="control_point control_point_5 control_point_top-left"></div>
+                        <div class="control_point control_point_5 control_point_top-right"></div>
+                        <div class="control_point control_point_5 control_point_bottom-left"></div>
+                        <div class="control_point control_point_5 control_point_bottom-right"></div>
+                    </div>
+                    <div class="OBD_section" id="OBD_section_3">
+                        <div class="OBD_section_image_container">
+                            <img alt="" class="OBD_section_image" src="/images/frame/OBD/OOD_3.webp">
+                        </div>
+                        <div class="control_point control_point_5 control_point_top-left"></div>
+                        <div class="control_point control_point_5 control_point_top-right"></div>
+                        <div class="control_point control_point_5 control_point_bottom-left"></div>
+                        <div class="control_point control_point_5 control_point_bottom-right"></div>
+                    </div>
+                    <div class="OBD_section" id="OBD_section_4">
+                        <div class="OBD_section_image_container">
+                            <img alt="" class="OBD_section_image" src="/images/frame/OBD/OOD_4.webp">
+                        </div>
+                        <div class="control_point control_point_5 control_point_top-left"></div>
+                        <div class="control_point control_point_5 control_point_top-right"></div>
+                        <div class="control_point control_point_5 control_point_bottom-left"></div>
+                        <div class="control_point control_point_5 control_point_bottom-right"></div>
+                    </div>
+                    <div class="OBD_section" id="OBD_section_5">
+                        <div class="OBD_section_image_container">
+                            <img alt="" class="OBD_section_image" src="/images/frame/OBD/OOD_5.webp">
+                        </div>
+                        <div class="control_point control_point_5 control_point_top-left"></div>
+                        <div class="control_point control_point_5 control_point_top-right"></div>
+                        <div class="control_point control_point_5 control_point_bottom-left"></div>
+                        <div class="control_point control_point_5 control_point_bottom-right"></div>
+                    </div>
+                    <div class="OBD_section" id="OBD_section_6">
+                        <div class="OBD_section_image_container">
+                            <img alt="" class="OBD_section_image" src="/images/frame/OBD/OOD_6.webp">
+                        </div>
+                        <div class="control_point control_point_5 control_point_top-left"></div>
+                        <div class="control_point control_point_5 control_point_top-right"></div>
+                        <div class="control_point control_point_5 control_point_bottom-left"></div>
+                        <div class="control_point control_point_5 control_point_bottom-right"></div>
+                    </div>
+                </div>
+                <div class="main_section" id="main_section_OBM">
+                    <footer>
+                        <p class="footer_name text_en text_b1">OFFICE AND OPERATIONAL - MOBILE</p>
+                        <p class="footer_part text_en text_b1">PART - 04</p>
+                    </footer>
+                    <div class="OBM_title">
+                        <div id="OBM_title_left">
+                            <p class="OBM_title_text title_cn text_d1">办公与业务系统</p>
+                            <p class="OBM_subtitle_text text_cn text_t2">(移动端)</p>
+                            <div id="OBM_title_bg_mask"></div>
+                        </div>
+                        <div id="OBM_title_code">
+                            <img id="OBM_title_code_img" src="/images/image_browser/OBM/code.png" alt="">
+                        </div>
+                    </div>
+                    <div class="OBM_section dashed_line dashed_line_6" id="OBM_section_1">
+                        <div class="control_point control_point_6 control_point_top-left"></div>
+                        <div class="control_point control_point_6 control_point_top-right"></div>
+                        <div class="control_point control_point_6 control_point_bottom-left"></div>
+                        <div class="control_point control_point_6 control_point_bottom-right"></div>
+                        <div class="OBM_section_image_container">
+                            <img class="OBM_section_image" src="/images/frame/OBM/OBM_01.webp" alt="">
+                        </div>
+                        <div id="OBM_sticker_1">
+                            <div class="OBM_sticker_mask" id="OBM_sticker_mask_1">
+                                <div class="OBM_sticker_title">
+                                    <p class="OBM_section_to_text text_cn text_t2">移动端办公系统</p>
+                                </div>
+                                <p class="OBM_section_time_text text_en text_b2">2023 - 2024</p>
+                                <div class="OBM_section_tags">
+                                    <p class="OBM_section_tag_text text_cn text_b2">#OA</p>
+                                    <p class="OBM_section_tag_text text_cn text_b2">#项目管理</p>
+                                    <p class="OBM_section_tag_text text_cn text_b2">#文件管理</p>
+                                </div>
+                                <div class="OBM_sticker_corner"></div>
+                            </div>
+                            <div class="OBM_section_tape" id="OBM_section_tape_1"></div>
+                        </div>
+                    </div>
+                    <div class="OBM_section dashed_line dashed_line_6" id="OBM_section_2">
+                        <div class="control_point control_point_6 control_point_top-left"></div>
+                        <div class="control_point control_point_6 control_point_top-right"></div>
+                        <div class="control_point control_point_6 control_point_bottom-left"></div>
+                        <div class="control_point control_point_6 control_point_bottom-right"></div>
+                        <div class="OBM_section_image_container">
+                            <img class="OBM_section_image" src="/images/frame/OBM/OBM_02.webp" alt="">
+                        </div>
+                        <div id="OBM_sticker_2">
+                            <div class="OBM_sticker_mask" id="OBM_sticker_mask_2">
+                                <div class="OBM_sticker_title">
+                                    <p class="OBM_section_to_text text_cn text_t2">农科院数字化项目</p>
+                                </div>
+                                <p class="OBM_section_time_text text_en text_b2">2022 - 2025</p>
+                                <div class="OBM_section_tags">
+                                    <p class="OBM_section_tag_text text_cn text_b2">#移动端OA</p>
+                                    <p class="OBM_section_tag_text text_cn text_b2">#移动端办事大厅</p>
+                                    <p class="OBM_section_tag_text text_cn text_b2">#小程序</p>
+                                </div>
+                                <div class="OBM_sticker_corner"></div>
+                            </div>
+                            <div class="OBM_section_tape" id="OBM_section_tape_2"></div>
+                        </div>
+                    </div>
+                    <div class="OBM_section dashed_line dashed_line_6" id="OBM_section_3">
+                        <div class="control_point control_point_6 control_point_top-left"></div>
+                        <div class="control_point control_point_6 control_point_top-right"></div>
+                        <div class="control_point control_point_6 control_point_bottom-left"></div>
+                        <div class="control_point control_point_6 control_point_bottom-right"></div>
+                        <div class="OBM_section_image_container">
+                            <img class="OBM_section_image" src="/images/frame/OBM/OBM_03.webp" alt="">
+                        </div>
+                        <div id="OBM_sticker_3">
+                            <div class="OBM_sticker_mask" id="OBM_sticker_mask_3">
+                                <div class="OBM_sticker_title">
+                                    <p class="OBM_section_to_text text_cn text_t2">湖南省三湘同心项目</p>
+                                </div>
+                                <p class="OBM_section_time_text text_en text_b2">2024 - 2025</p>
+                                <div class="OBM_section_tags">
+                                    <p class="OBM_section_tag_text text_cn text_b2">#学习</p>
+                                    <p class="OBM_section_tag_text text_cn text_b2">#交流</p>
+                                    <p class="OBM_section_tag_text text_cn text_b2">#课程</p>
+                                    <p class="OBM_section_tag_text text_cn text_b2">#新闻</p>
+                                    <p class="OBM_section_tag_text text_cn text_b2">#活动</p>
+                                </div>
+                                <div class="OBM_sticker_corner"></div>
+                            </div>
+                            <div class="OBM_section_tape" id="OBM_section_tape_3"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="main_section" id="main_section_others">
+                    <footer>
+                        <p class="footer_name text_en text_b1">OTHERS</p>
+                        <p class="footer_part text_en text_b1">PART - 06</p>
+                    </footer>
+                </div>
+                <div class="main_section" id="main_section_about_me">
+                    <footer>
+                        <p class="footer_name text_en text_b1">ABOUT ME</p>
+                        <p class="footer_part text_en text_b1">PART - 07</p>
+                    </footer>
+                    <div id="AM_field">
+                        <div id="AM_field_container">
+                            <div class="AM_field_title">
+                                <p id="AM_field_title_text" class="title_cn text_d1">领域</p>
+                                <p id="AM_field_title_english_text" class="text_en text_t3">Field</p>
+                                <div id="AM_field_title_bg">
+                                    <div class="AM_title_bg_color_source_1"></div>
+                                    <img src="/images/frame/DV/halftone.webp" alt="" class="AM_title_bg_img">
+                                </div>
+                            </div>
+                            <ul class="about_me_field_ul">
+                                <li class="about_me_field_li">
+                                    <div class="about_me_field_name">
+                                        <p class="about_me_field_name_text text_cn text_b3">用户界面设计</p>
+                                        <p class="about_me_field_name_text_english text_en text_b2">User Interface Design</p>
+                                    </div>
+                                    <div class="about_me_field_tags">
+                                        <div class="tag_container"><span class="tag_text">Figma</span></div>
+                                        <div class="tag_container"><span class="tag_text">Photoshop</span></div>
+                                        <div class="tag_container"><span class="tag_text">Illustrator</span></div>
+                                        <div class="tag_container"><span class="tag_text">Sketch</span></div>
+                                    </div>
+                                </li>
+                                <li class="about_me_field_li">
+                                    <div class="about_me_field_name">
+                                        <p class="about_me_field_name_text text_cn text_b3">网页动效、交互、3D渲染</p>
+                                        <p class="about_me_field_name_text_english text_en text_b2">
+                                            Web animation
+                                            <span class="separator separator_small"></span>
+                                            Interaction
+                                            <span class="separator separator_small"></span>
+                                            3D Rendering
+                                        </p>
+                                    </div>
+                                    <div class="about_me_field_tags">
+                                        <div class="tag_container"><span class="tag_text">three.js</span></div>
+                                        <div class="tag_container"><span class="tag_text">gsap.js</span></div>
+                                        <div class="tag_container"><span class="tag_text">html</span></div>
+                                        <div class="tag_container"><span class="tag_text">css</span></div>
+                                        <div class="tag_container"><span class="tag_text">javascript</span></div>
+                                    </div>
+                                </li>
+                                <li class="about_me_field_li">
+                                    <div class="about_me_field_name">
+                                        <p class="about_me_field_name_text text_cn text_b3">3D建模、动画、风格化渲染</p>
+                                        <p class="about_me_field_name_text_english text_en text_b2">
+                                            Modeling
+                                            <span class="separator separator_small"></span>
+                                            Animation
+                                            <span class="separator separator_small"></span>
+                                            Stylized Rendering
+                                        </p>
+                                    </div>
+                                    <div class="about_me_field_tags">
+                                        <div class="tag_container"><span class="tag_text">blender</span></div>
+                                        <div class="tag_container"><span class="tag_text">marvelous designer</span>
+                                        </div>
+                                        <div class="tag_container"><span class="tag_text">substance designer</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="about_me_field_li">
+                                    <div class="about_me_field_name">
+                                        <p class="about_me_field_name_text text_cn text_b3">可视化交互、游戏开发</p>
+                                        <p class="about_me_field_name_text_english text_en text_b2">
+                                            Visual Interaction
+                                            <span class="separator separator_small"></span>
+                                            Game Development
+                                        </p>
+                                    </div>
+                                    <div class="about_me_field_tags">
+                                        <div class="tag_container"><span class="tag_text">Unity</span></div>
+                                        <div class="tag_container"><span class="tag_text">C#</span></div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div id="AM_field_bg">
+                            <div id="about_me_field_bg_mask">
+                                <img id="about_me_circle" src="/images/frame/AM/circle.webp" alt="">
+                            </div>
+                            <div id="about_me_field_layer_2"></div>
+                            <div id="about_me_field_layer_3"></div>
+                            <div id="AM_field_sticker"></div>
+                        </div>
+                        <img id="AM_field_tape" src="/images/frame/AM/tape.webp" alt="">
+                    </div>
+                    <div id="AM_contact">
+                        <DIV class="top_edge">
+                            <div class="top_edge_1">
+                                <div class="top_edge_number">01</div>
+                                <div class="top_edge_name">CONTACT ME - 20250815</div>
+                                <div class="top_edge_dot">■</div>
+                            </div>
+                            <div class="top_edge_2"></div>
+                        </DIV>
+                        <div id="AM_contact_container">
+                            <div class="AM_contact_title">
+                                <p id="AM_contact_title_text_english" class="text_en text_t1">Contact Me</p>
+                                <p id="AM_contact_title_text" class="title_cn text_t3">联系方式</p>
+                            </div>
+                            <ul class="AM_contact_ul">
+                                <li class="about_me_contact_li">
+                                    <img alt="" class="about_me_contact_icon" src="/icons/email.webp">
+                                    <p class="about_me_contact_text_name text_en text_b2">Email</p>
+                                    <p class="about_me_contact_text_content text_cn text_b2">agehadriftage@gmail.com</p>
+                                </li>
+                                <li class="about_me_contact_li">
+                                    <img alt="" class="about_me_contact_icon" src="/icons/wechat.webp">
+                                    <p class="about_me_contact_text_name text_en text_b2">WeChat</p>
+                                    <p class="about_me_contact_text_content text_cn text_b2">Apocrita</p>
+
+                                </li>
+                                <li class="about_me_contact_li">
+                                    <img alt="" class="about_me_contact_icon" src="/icons/phone.webp">
+                                    <p class="about_me_contact_text_name text_en text_b2">Phone</p>
+                                    <p class="about_me_contact_text_content text_cn text_b2">+86 15168479096</p>
+                                </li>
+                                <li class="about_me_contact_li">
+                                    <img alt="" class="about_me_contact_icon" src="/icons/phone.webp">
+                                    <p class="about_me_contact_text_name text_en text_b2">Address</p>
+                                    <p class="about_me_contact_text_content text_cn text_b2">浙江省杭州市上城区</p>
+                                </li>
+                            </ul>
+                            <div id="AM_contact_photo_container" class="dashed_line dashed_line_5">
+                                <div class="control_point control_point_6 control_point_top-left"></div>
+                                <div class="control_point control_point_6 control_point_top-right"></div>
+                                <div class="control_point control_point_6 control_point_bottom-left"></div>
+                                <div class="control_point control_point_6 control_point_bottom-right"></div>
+                                <img id="AM_contact_photo" src="/images/frame/AM/photo.webp" alt="">
+                            </div>
+                        </div>
+                        <div id="AM_contact_bg"></div>
+                    </div>
+                    <div id="AM_experience">
+                        <DIV class="top_edge">
+                            <div class="top_edge_1">
+                                <div class="top_edge_number">01</div>
+                                <div class="top_edge_name">MY EXPERIENCE - 20250815</div>
+                                <div class="top_edge_dot">■</div>
+                            </div>
+                            <div class="top_edge_2"></div>
+                        </DIV>
+                        <div id="AM_experience_container">
+                            <div id="AM_experience_title_area">
+                                <div id="AM_experience_title">
+                                    <div class="control_point control_point_3 control_point_top-left"></div>
+                                    <div class="control_point control_point_3 control_point_top-right"></div>
+                                    <div class="control_point control_point_3 control_point_bottom-left"></div>
+                                    <div class="control_point control_point_3 control_point_bottom-right"></div>
+                                    <p id="AM_experience_title_text" class="title_cn text_t3">经历</p>
+                                    <p id="AM_title_text_english" class="text_en text_t1">Experience</p>
+                                </div>
+                            </div>
+                            <ul class="about_me_experience_ul">
+                                <li class="about_me_experience_li">
+                                    <div class="about_me_experience_dot_container">
+                                        <div class="about_me_experience_dot"></div>
+                                    </div>
+                                    <p class="AM_experience_time text_en text_b3">2014 - 2018</p>
+                                    <pre class="AM_experience_job text_cn text_b2">鲁迅美术学院 建筑艺术设计   本科</pre>
+                                </li>
+                                <li class="about_me_experience_line_area">
+                                    <span class="about_me_experience_line"></span>
+                                </li>
+                                <li class="about_me_experience_li">
+                                    <div class="about_me_experience_dot_container">
+                                        <div class="about_me_experience_dot"></div>
+                                    </div>
+                                    <p class="AM_experience_time text_en text_b3">2019 - 2022</p>
+                                    <pre class="AM_experience_job text_cn text_b2">杭州跃翔科技有限公司   UI设计师</pre>
+                                </li>
+                                <li class="about_me_experience_line_area">
+                                    <span class="about_me_experience_line"></span>
+                                </li>
+                                <li class="about_me_experience_li">
+                                    <div class="about_me_experience_dot_container">
+                                        <div class="about_me_experience_dot"></div>
+                                    </div>
+                                    <p class="AM_experience_time text_en text_b3">2022 - 2025</p>
+                                    <pre class="AM_experience_job text_cn text_b2">杭州跃翔科技有限公司   设计主管</pre>
+                                </li>
+                                <li class="about_me_experience_line_area">
+                                    <span class="about_me_experience_line"></span>
+                                </li>
+                            </ul>
+                            <img id="AM_experience_stamp" src="/images/frame/AM/stamp.webp" alt="">
+                        </div>
+                        <div id="AM_experience_bg"></div>
+                        <img id="AM_tag_image" src="/images/frame/AM/tag.webp" alt="">
+                    </div>
+                </div>
+            </div>
+        </main>
+        <main id="image_browser">
+            <div class="page_container">
+                <footer class="page_header">
+                    <p class="footer_name text_en text_b1">IMAGE BROWSER</p>
+                    <p class="footer_part text_en text_b1">DATA VISUALIZATION</p>
+                </footer>
+                <div id="page_footer">
+                    <div class="bottom_text text_cn text_b1" id="bottom_left">||| SHANGCHENG DISTRICT,HANGZHOU,ZHEJIANG PROVINCE</div>
+                    <div class="bottom_text text_cn text_b1" id="bottom_right">08/12/2025</div>
+                </div>
+                <div id="page_container_1">
+                    <div class="top_edge">
+                        <div class="top_edge_1">
+                            <div class="top_edge_number">01</div>
+                            <div class="top_edge_name">IMAGE BROWSER - 20250815</div>
+                            <div class="top_edge_dot">■</div>
+                        </div>
+                        <div class="top_edge_2"></div>
+                    </div>
+                    <div id="page_main">
+                        <div id="page_content">
+                            <div id="image_player_area">
+                                <!-- 图片容器现在是空的，由JavaScript动态填充 -->
+                                <div id="image_container">
+                                    <!-- 动态加载的图片将插入到这里 -->
+                                </div>
+                                <div id="image_frame_border" class="dashed_line dashed_line_1" >
+                                    <div class="control_point control_point_1 control_point_top-left"></div>
+                                    <div class="control_point control_point_1 control_point_bottom-left"></div>
+                                    <div class="control_point control_point_1 control_point_top-right"></div>
+                                    <div class="control_point control_point_1 control_point_bottom-right"></div>
+                                </div>
+                            </div>
+                            <div id="page_wireframe_area">
+                                <div id="page_wireframe_1" class="dashed_line dashed_line_1">
+                                    <div class="paper_wireframe_diagonals">
+                                        <svg class="paper_wireframe_diagonal-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+                                            <line x1="0" y1="0" x2="100" y2="100" stroke-width="1"/>
+                                            <line x1="100" y1="0" x2="0" y2="100" stroke-width="1"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div id="page_wireframe_2" class="dashed_line dashed_line_1">
+                                    <div class="paper_wireframe_diagonals">
+                                        <svg class="paper_wireframe_diagonal-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+                                            <line x1="0" y1="0" x2="100" y2="100" stroke-width="1"/>
+                                            <line x1="100" y1="0" x2="0" y2="100" stroke-width="1"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <img id="page_1_ticket" src="/images/image_browser/ticket.webp" alt="">
+                            <img id="page_1_eye" src="/images/image_browser/eye.webp" alt="">
+                            <div id="page_1_right">
+                                    <div id="page_1_right_1">
+                                    <div class="scroll_content_group">
+                                        <p class="r1_text title_en text_d4">WELCOME TO MY PORTFOLIO WEBSITE</p>
+                                        <p class="r1_text title_en text_d4">WELCOME TO MY PORTFOLIO WEBSITE</p>
+                                        <p class="r1_text title_en text_d4">WELCOME TO MY PORTFOLIO WEBSITE</p>
+                                    </div>
+                                    <div class="scroll_content_group">
+                                        <p class="r1_text title_en text_d4">WELCOME TO MY PORTFOLIO WEBSITE</p>
+                                        <p class="r1_text title_en text_d4">WELCOME TO MY PORTFOLIO WEBSITE</p>
+                                        <p class="r1_text title_en text_d4">WELCOME TO MY PORTFOLIO WEBSITE</p>
+                                    </div>
+                                </div>
+                                <div id="page_1_right_2">
+                                    <div class="scroll_content_group_2">
+                                        <p class="r2_text title_en text_d4">I AM AGEHA SUN</p>
+                                        <p class="r2_text title_en text_d4">I AM AGEHA SUN</p>
+                                    </div>
+                                    <div class="scroll_content_group_2">
+                                        <p class="r2_text title_en text_d4">I AM AGEHA SUN</p>
+                                        <p class="r2_text title_en text_d4">I AM AGEHA SUN</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="image_data">
+                    <div id="image_description_0" class="text_cn text_t1">1231</div>
+                    <div id="image_description_1" class="text_cn text_t1">></div>
+                    <div id="image_description_2" class="text_cn text_d2">21313231</div>
+                    <div id="image_description_3" class="text_cn text_t1">name</div>
+                </div>
+                <div id="page_container_2">
+                    <div class="top_edge">
+                        <div class="top_edge_1">
+                            <div class="top_edge_number">02</div>
+                            <div class="top_edge_name">PORTFOLIO - 20241216</div>
+                            <div class="top_edge_dot">■</div>
+                        </div>
+                        <div class="top_edge_2"></div>
+                    </div>
+                    <div id="page_content_2"></div>
+                </div>
+                <div class="button_back_container">
+                    <div id="button_back">
+                        <img alt="" id="button_back_image" src="/icons/page_frame/arrow_left.webp">
+                        <div id="button_fill"></div>
+                    </div>
+                </div>
+                <div class="button_container_image">
+                    <div id="button_last">
+                        <img alt="" class="button_arrow_image" src="/icons/page_frame/arrow_up.webp">
+                        <div class="button_fill"></div>
+                    </div>
+                    <div id="button_next">
+                        <img alt="" class="button_arrow_image" src="/icons/page_frame/arrow_down.webp">
+                        <div class="button_fill"></div>
+                    </div>
+                </div>
+                <div id="current_number">
+                    <p id="current_number_text" class="title_en text_d4"></p>
+                    <p class="separator_medium"></p>
+                    <p id="max_number_text" class="text_en text_d1"></p>
+                    <img src="/icons/page_frame/icon_page_bg.png" class="icon_page_bg" alt="">
+                </div>
+            </div>
+        </main>
+        <div id="unsupported_device">
+            <div id="unsupported_device_tips">
+                <div id="unsupported_device_cn">
+                    <div id="unsupported_device_1_cn" class="text_cn text_t2">抱歉</div>
+                    <div id="unsupported_device_2_cn" class="text_cn text_t2">暂不支持此设备</div>
+                    <div id="unsupported_device_3_cn" class="text_cn text_t2">建议使用大屏设备访问</div>
+                </div>
+                <div id="unsupported_device_en">
+                    <div id="unsupported_device_1_en" class="text_en text_t1">Sorry</div>
+                    <div id="unsupported_device_2_en" class="text_en text_t1">This device is not currently supported,</div>
+                    <div id="unsupported_device_3_en" class="text_en text_t1">Please switch to a larger screen.</div>
+                </div>
+                <div class="control_point control_point_top-left"></div>
+                <div class="control_point control_point_top-right"></div>
+                <div class="control_point control_point_bottom-left"></div>
+                <div class="control_point control_point_bottom-right"></div>
+            </div>
+        </div>
+        <div id="background_round_1"></div>
+        <div id="background_round_2"></div>
+        <div id="background_noise"></div>
+    </div>
+
+</body>
+
+</html>
